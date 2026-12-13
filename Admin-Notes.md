@@ -3,7 +3,7 @@
 ## Reminders
 1. Remind OV and Vijay
 2. Sync and update customers - SAP - UAT
-3. Na
+3. N
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTE2NTI1MTA2NjldfQ==
+eyJoaXN0b3J5IjpbNjc4MDAwNzM2XX0=
 -->
